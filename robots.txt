@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://nicklanc777.github.io/tte-pages/sitemap.xml

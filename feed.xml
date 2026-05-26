@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>tactical trading edge</title>
+    <link href="https://nicklanc777.github.io/tte-pages/feed.xml" rel="self" />
+    <link href="https://nicklanc777.github.io/tte-pages" />
+    <updated>2026-05-26T16:19:04+02:00</updated>
+    <author>
+        <name>Nick Lancaster</name>
+    </author>
+    <id>https://nicklanc777.github.io/tte-pages</id>
+
+    <entry>
+        <title>Hi world</title>
+        <author>
+            <name>Nick Lancaster</name>
+        </author>
+        <link href="https://nicklanc777.github.io/tte-pages/hi-world.html"/>
+        <id>https://nicklanc777.github.io/tte-pages/hi-world.html</id>
+
+        <updated>2026-05-26T16:19:04+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    pwuihcpsnvopiqvioqfv q;vibq;vnqekrv qrkbvlnk.xg
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <h2>pwuihcpsnvopiqvioqfv</h2>
+<p>q;vibq;vnqekrv</p>
+<p>qrkbvlnk.xg</p>
+<p> </p>
+            ]]>
+        </content>
+    </entry>
+</feed>

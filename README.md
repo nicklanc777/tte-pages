@@ -1,2 +1,0 @@
-# tte-pages
-tacticaltrading

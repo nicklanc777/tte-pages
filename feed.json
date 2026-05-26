@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "tactical trading edge",
+    "description": "",
+    "home_page_url": "https://nicklanc777.github.io/tte-pages",
+    "feed_url": "https://nicklanc777.github.io/tte-pages/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Nick Lancaster"
+    },
+    "items": [
+        {
+            "id": "https://nicklanc777.github.io/tte-pages/hi-world.html",
+            "url": "https://nicklanc777.github.io/tte-pages/hi-world.html",
+            "title": "Hi world",
+            "summary": "pwuihcpsnvopiqvioqfv q;vibq;vnqekrv qrkbvlnk.xg",
+            "content_html": "<h2>pwuihcpsnvopiqvioqfv</h2>\n<p>q;vibq;vnqekrv</p>\n<p>qrkbvlnk.xg</p>\n<p> </p>",
+            "author": {
+                "name": "Nick Lancaster"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-05-26T16:19:04+02:00",
+            "date_modified": "2026-05-26T16:19:04+02:00"
+        }
+    ]
+}
